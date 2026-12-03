@@ -1,0 +1,557 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+body {
+    width: 100%;
+    min-width: 320px;
+    overflow-x: hidden;
+    padding-top: 105px;
+    background: #000;
+    color: #f5f5f5;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+/* CABEÇALHO - MANTIDO ORIGINAL */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 100%;
+    min-height: 105px;
+    padding: 12px 35px;
+    gap: 25px;
+
+    background: #000;
+    border-bottom: 1px solid #333;
+}
+
+.logo img {
+    width: 150px;
+    height: auto;
+}
+
+.nav ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    list-style: none;
+}
+
+.nav a {
+    display: block;
+    padding: 9px 12px;
+    color: #f5f5f5;
+    font-size: 14px;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: .3s;
+}
+
+.nav a:hover {
+    color: #000;
+    background: #f5f5f5;
+}
+
+
+/* REDES SOCIAIS */
+
+.redes {
+    width: 90%;
+    max-width: 1100px;
+    margin: 55px auto 60px;
+    text-align: center;
+}
+
+.redes h1 {
+    font-size: 36px;
+    line-height: 1.3;
+}
+
+.redes > p {
+    margin-top: 10px;
+    color: #aaa;
+    font-size: 15px;
+}
+
+.redes-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    margin-top: 25px;
+}
+
+.rede-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 20px;
+
+    color: #fff;
+    background: #171717;
+    border: 1px solid #444;
+    border-radius: 7px;
+
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.rede-link:hover {
+    background: #292929;
+    border-color: #aaa;
+    transform: translateY(-3px);
+}
+
+.icone-rede {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 25px;
+    height: 25px;
+    color: #fff;
+}
+
+.icone-rede svg {
+    width: 100%;
+    height: 100%;
+}
+
+.rede-link.selecionado {
+    color: #ccc;
+    border-color: #888;
+}
+
+
+/* TÍTULO DOS FORMULÁRIOS */
+
+.formularios {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto 60px;
+}
+
+.titulo-formularios {
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.titulo-formularios h2 {
+    font-size: 30px;
+}
+
+.titulo-formularios p {
+    margin-top: 8px;
+    color: #999;
+    font-size: 15px;
+}
+
+
+/* GRADE */
+
+.grade-formularios {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    align-items: stretch;
+}
+
+
+/* CARDS */
+
+.card-form {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 30px;
+
+    background: #1c1c1c;
+    color: #fff;
+    border: 1px solid #333;
+    border-radius: 12px;
+
+    transition: .3s;
+}
+
+.card-form:hover {
+    border-color: #666;
+    transform: translateY(-3px);
+}
+
+.card-form h2 {
+    margin-bottom: 10px;
+    font-size: 25px;
+    line-height: 1.3;
+}
+
+.card-form h3 {
+    margin-bottom: 18px;
+    color: #aaa;
+    font-size: 14px;
+    font-weight: normal;
+    letter-spacing: .5px;
+}
+
+
+/* IMAGENS DOS FORMULÁRIOS */
+
+.card-form img {
+    width: 100%;
+    height: 180px;
+    margin-bottom: 22px;
+    object-fit: cover;
+    border-radius: 9px;
+}
+
+
+/* FORMULÁRIOS */
+
+.card-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    width: 100%;
+}
+
+.card-form label {
+    margin-top: 5px;
+    color: #f5f5f5;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.card-form input,
+.card-form textarea,
+.card-form select {
+    width: 100%;
+    min-width: 0;
+    padding: 12px;
+
+    background: #f5f5f5;
+    color: #111;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    outline: none;
+    transition: .3s;
+}
+
+.card-form input {
+    min-height: 44px;
+}
+
+.card-form textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.card-form select {
+    min-height: 44px;
+    cursor: pointer;
+}
+
+.card-form input:focus,
+.card-form textarea:focus,
+.card-form select:focus {
+    border-color: #999;
+    box-shadow: 0 0 0 2px rgba(255, 255, 255, .10);
+}
+
+.card-form input::placeholder,
+.card-form textarea::placeholder {
+    color: #777;
+}
+
+
+/* ARQUIVO PDF */
+
+.card-form input[type="file"] {
+    width: 100%;
+    min-width: 0;
+    padding: 10px 0;
+    color: #ccc;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13px;
+}
+
+.card-form input[type="file"]::file-selector-button {
+    padding: 9px 13px;
+    margin-right: 10px;
+    background: #333;
+    color: #fff;
+    border: 1px solid #555;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.card-form input[type="file"]::file-selector-button:hover {
+    background: #444;
+}
+
+
+/* BOTÕES */
+
+.card-form button {
+    width: 100%;
+    min-height: 46px;
+    margin-top: 12px;
+    padding: 13px;
+
+    background: #333;
+    color: #fff;
+    border: 1px solid #555;
+    border-radius: 5px;
+
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.card-form button:hover {
+    background: #555;
+    border-color: #777;
+    transform: translateY(-2px);
+}
+
+.card-form button:active {
+    transform: translateY(0);
+}
+
+
+/* STATUS */
+
+#status-curriculo {
+    margin-top: 10px;
+    color: #ccc;
+    font-size: 13px;
+    line-height: 1.5;
+    overflow-wrap: break-word;
+}
+
+
+/* RODAPÉ */
+
+.rodape {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    gap: 15px;
+    padding: 35px 20px;
+    border-top: 1px solid #292929;
+    text-align: center;
+}
+
+.rodape img {
+    width: 125px;
+    height: auto;
+}
+
+.rodape p {
+    color: #999;
+    font-size: 13px;
+}
+
+
+/* TABLETS */
+
+@media (max-width: 900px) {
+
+    .card-form {
+        padding: 22px;
+    }
+
+    .card-form h2 {
+        font-size: 23px;
+    }
+
+}
+
+
+/* CELULARES */
+
+@media (max-width: 650px) {
+
+    body {
+        padding-top: 0;
+    }
+
+    .navbar {
+        position: relative;
+        flex-direction: column;
+        justify-content: center;
+        min-height: auto;
+        gap: 12px;
+        padding: 15px 10px;
+    }
+
+    .logo img {
+        width: 125px;
+    }
+
+    .nav {
+        width: 100%;
+    }
+
+    .nav ul {
+        justify-content: center;
+        gap: 4px;
+    }
+
+    .nav a {
+        padding: 7px 6px;
+        font-size: 11px;
+    }
+
+    .redes {
+        width: 90%;
+        margin: 40px auto;
+    }
+
+    .redes h1 {
+        font-size: 26px;
+    }
+
+    .redes > p {
+        font-size: 14px;
+    }
+
+    .redes-links {
+        gap: 10px;
+    }
+
+    .rede-link {
+        padding: 10px 14px;
+        font-size: 13px;
+    }
+
+    .formularios {
+        width: 90%;
+        margin: 35px auto;
+    }
+
+    .titulo-formularios h2 {
+        font-size: 25px;
+    }
+
+    .titulo-formularios p {
+        font-size: 14px;
+    }
+
+    .grade-formularios {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .card-form {
+        padding: 22px;
+        border-radius: 10px;
+    }
+
+    .card-form h2 {
+        font-size: 23px;
+    }
+
+    .card-form h3 {
+        font-size: 13px;
+    }
+
+    .card-form img {
+        height: 190px;
+    }
+
+    .card-form label {
+        font-size: 13px;
+    }
+
+    .rodape {
+        padding: 30px 15px;
+    }
+
+}
+
+
+/* CELULARES PEQUENOS */
+
+@media (max-width: 380px) {
+
+    .nav ul {
+        gap: 2px;
+    }
+
+    .nav a {
+        padding: 6px 5px;
+        font-size: 10px;
+    }
+
+    .redes h1 {
+        font-size: 23px;
+    }
+
+    .card-form {
+        padding: 18px;
+    }
+
+    .card-form h2 {
+        font-size: 21px;
+    }
+
+    .card-form img {
+        height: 160px;
+    }
+
+}
+
+
+/* ACESSIBILIDADE */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}

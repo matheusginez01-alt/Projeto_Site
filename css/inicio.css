@@ -1,0 +1,883 @@
+
+/* ==============================
+   CONFIGURAÇÕES GERAIS
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+body {
+    width: 100%;
+    overflow-x: hidden;
+    padding-top: 105px;
+    background: #000;
+    color: #f5f5f5;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    color: inherit;
+}
+
+a:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 4px;
+}
+
+/* ==============================
+   MENU DE NAVEGAÇÃO
+============================== */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    width: 100%;
+    min-height: 105px;
+    padding: 12px 35px;
+    background: #000;
+    border-bottom: 1px solid #292929;
+}
+
+.logo img {
+    display: block;
+    width: 150px;
+    height: auto;
+}
+
+.nav ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    list-style: none;
+}
+
+.nav a {
+    display: block;
+    padding: 9px 12px;
+    color: #f5f5f5;
+    font-size: 14px;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: .3s;
+}
+
+.nav a:hover {
+    color: #000;
+    background: #f5f5f5;
+}
+
+/* ==============================
+   BANNER PRINCIPAL
+============================== */
+
+.banner {
+    position: relative;
+    width: 100%;
+    height: 600px;
+    overflow: hidden;
+}
+
+.banner > img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-bottom: 2px solid #292929;
+}
+
+.banner::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, .95),
+        rgba(0, 0, 0, .72) 40%,
+        rgba(0, 0, 0, .05)
+    );
+}
+
+.texto {
+    position: absolute;
+    top: 50%;
+    left: 6%;
+    z-index: 1;
+    width: 48%;
+    max-width: 650px;
+    transform: translateY(-50%);
+}
+
+.texto h2 {
+    margin-bottom: 10px;
+    font-size: 21px;
+    font-weight: 400;
+}
+
+.texto h1 {
+    max-width: 800px;
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.2;
+    font-weight: 800;
+}
+
+.texto p {
+    max-width: 450px;
+    margin-top: 22px;
+    color: #ddd;
+    font-size: 18px;
+}
+
+/* ==============================
+   MISSÃO, VISÃO E VALORES
+============================== */
+
+.mvv {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 35px;
+    padding: 55px 5%;
+    border-bottom: 1px solid #292929;
+}
+
+.cmmv {
+    min-width: 0;
+    padding: 28px;
+    border: 2px solid #000;
+    border-radius: 10px;
+    transition: transform .3s, border-color .5s;
+}
+
+.cmmv:hover {
+    transform: translateY(-5px);
+    border-color: #777;
+}
+
+.mvv h2 {
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+.mvv p,
+.mvv li {
+    color: #ccc;
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+.mvv ul {
+    padding-left: 20px;
+}
+
+/* ==============================
+   SERVIÇOS
+============================== */
+
+.servicos {
+    padding: 65px 0;
+}
+
+.titulo-servicos,
+.titulo-parceiros {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto 40px;
+}
+
+.sobretitulo {
+    display: block;
+    margin-bottom: 10px;
+    color: #aaa;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.titulo-servicos h2,
+.titulo-parceiros h2 {
+    font-size: clamp(27px, 3vw, 38px);
+    line-height: 1.25;
+}
+
+.titulo-servicos > p {
+    max-width: 850px;
+    margin-top: 18px;
+    color: #bbb;
+    font-size: 19px;
+    line-height: 1.8;
+}
+
+.colunas {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    width: 90%;
+    max-width: 1200px;
+    margin: 45px auto 0;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 28px;
+    background: #171717;
+    border: 1px solid #292929;
+    border-radius: 10px;
+    transition: transform .3s, border-color .3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #777;
+}
+
+.card h3 {
+    margin-bottom: 14px;
+    font-size: 24px;
+    line-height: 1.4;
+}
+
+.card p {
+    flex: 1;
+    margin-bottom: 25px;
+    color: #bbb;
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.btn-orcamento {
+    display: block;
+    width: 100%;
+    margin-top: auto;
+    padding: 12px;
+    background: #252525;
+    border: 1px solid #444;
+    border-radius: 5px;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.btn-orcamento:hover {
+    background: #f5f5f5;
+    color: #000;
+}
+
+/* ==============================
+   HISTÓRIA DA EMPRESA
+============================== */
+
+.historia {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+    width: 90%;
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 85px 0;
+    border-bottom: 1px solid #292929;
+}
+
+.historia-texto {
+    min-width: 0;
+}
+
+.historia-texto h2 {
+    margin-bottom: 25px;
+    font-size: clamp(36px, 4vw, 48px);
+    line-height: 1.2;
+}
+
+.historia-texto p {
+    margin-bottom: 18px;
+    color: #bbb;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.historia-imagens {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+}
+
+.historia-imagens img {
+    display: block;
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    object-fit: contain;
+    border: 1px solid #292929;
+    border-radius: 7px;
+}
+
+/* ==============================
+   DIRETORIA
+============================== */
+
+.grupo-equipe {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 75px 0 90px;
+    border-top: 1px solid #292929;
+}
+
+.grupo-equipe h2 {
+    margin-bottom: 30px;
+    font-size: 36px;
+    color: #f5f5f5;
+}
+
+.pessoas {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.pessoa {
+    overflow: hidden;
+    background: #171717;
+    border: 1px solid #292929;
+    border-radius: 8px;
+    transition: transform .3s, border-color .3s;
+}
+
+.pessoa:hover {
+    transform: translateY(-5px);
+    border-color: #777;
+}
+
+.pessoa img {
+    display: block;
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    object-position: center;
+    background: #202020;
+}
+
+.pessoa div {
+    padding: 18px;
+}
+
+.pessoa h3 {
+    font-size: 17px;
+    line-height: 1.4;
+}
+
+.pessoa p {
+    margin-top: 5px;
+    color: #999;
+    font-size: 14px;
+}
+
+/* ==============================
+   EMPRESAS PARCEIRAS
+============================== */
+
+.secao-parceiros {
+    padding: 50px 0 70px;
+    border-top: 1px solid #252525;
+    border-bottom: 1px solid #252525;
+}
+
+.parceiros-container {
+    width: 100%;
+    overflow: hidden;
+    margin-top: 45px;
+}
+
+.parceiros {
+    display: flex;
+    width: max-content;
+    animation: deslizar 60s linear infinite;
+}
+
+.grupo-parceiros {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 50px;
+    padding-right: 50px;
+}
+
+.grupo-parceiros img {
+    display: block;
+    flex-shrink: 0;
+    width: auto;
+    max-width: 170px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.parceiros-container:hover .parceiros {
+    animation-play-state: paused;
+}
+
+@keyframes deslizar {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+/* ==============================
+   REGIÕES DE ATUAÇÃO
+============================== */
+
+.mapa {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    width: 90%;
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 80px 0;
+}
+
+.esquerda {
+    flex: 1;
+    min-width: 0;
+}
+
+.esquerda h2 {
+    margin-bottom: 20px;
+    font-size: 36px;
+}
+
+.esquerda > p {
+    max-width: 500px;
+    color: #bbb;
+    font-size: 22px;
+    line-height: 1.6;
+}
+
+.indicadores {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 45px;
+    margin-top: 35px;
+}
+
+.indicadores div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.indicadores strong {
+    font-size: 38px;
+    line-height: 1.2;
+}
+
+.indicadores span {
+    color: #aaa;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.direita {
+    flex: 1.2;
+    min-width: 0;
+}
+
+.direita img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* ==============================
+   RODAPÉ
+============================== */
+
+.rodape {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    padding: 35px 20px;
+    border-top: 1px solid #292929;
+    text-align: center;
+}
+
+.rodape img {
+    width: 125px;
+    height: auto;
+}
+
+.rodape p {
+    color: #999;
+    font-size: 13px;
+}
+
+/* ==============================
+   TABLETS E NOTEBOOKS MENORES
+============================== */
+
+@media (min-width: 651px) and (max-width: 1000px) {
+
+    .navbar {
+        padding: 12px 20px;
+        gap: 15px;
+    }
+
+    .logo img {
+        width: 120px;
+    }
+
+    .nav ul {
+        gap: 4px;
+    }
+
+    .nav a {
+        padding: 8px;
+        font-size: 12px;
+    }
+
+    .banner {
+        height: 520px;
+    }
+
+    .texto {
+        width: 60%;
+    }
+
+    .mvv {
+        gap: 15px;
+        padding: 45px 3%;
+    }
+
+    .cmmv {
+        padding: 20px;
+    }
+
+    .mvv p,
+    .mvv li {
+        font-size: 16px;
+    }
+
+    .colunas {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .historia {
+        gap: 30px;
+    }
+
+    .historia-texto p {
+        font-size: 16px;
+    }
+
+    .pessoas {
+        gap: 15px;
+    }
+
+    .pessoa img {
+        height: 230px;
+    }
+
+    .pessoa h3 {
+        font-size: 15px;
+    }
+
+    .mapa {
+        gap: 25px;
+    }
+
+    .esquerda > p {
+        font-size: 18px;
+    }
+}
+
+/* ==============================
+   CELULARES
+============================== */
+
+@media (max-width: 650px) {
+
+    body {
+        padding-top: 0;
+    }
+
+    /* MENU */
+
+    .navbar {
+        position: relative;
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px 10px;
+    }
+
+    .logo img {
+        width: 125px;
+    }
+
+    .nav {
+        width: 100%;
+    }
+
+    .nav ul {
+        justify-content: center;
+        gap: 4px;
+    }
+
+    .nav a {
+        padding: 7px;
+        font-size: 11px;
+    }
+
+    /* BANNER */
+
+    .banner {
+        height: 470px;
+    }
+
+    .banner > img {
+        object-position: 60% center;
+    }
+
+    .banner::after {
+        background: linear-gradient(
+            90deg,
+            rgba(0, 0, 0, .9),
+            rgba(0, 0, 0, .35)
+        );
+    }
+
+    .texto {
+        left: 6%;
+        width: 88%;
+    }
+
+    .texto h2 {
+        font-size: 17px;
+    }
+
+    .texto h1 {
+        font-size: 39px;
+    }
+
+    .texto p {
+        font-size: 15px;
+    }
+
+    /* MISSÃO, VISÃO E VALORES */
+
+    .mvv {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 35px 7%;
+    }
+
+    .cmmv {
+        padding: 22px;
+    }
+
+    .mvv h2 {
+        font-size: 22px;
+    }
+
+    .mvv p,
+    .mvv li {
+        font-size: 15px;
+    }
+
+    /* SERVIÇOS */
+
+    .servicos {
+        padding: 45px 0;
+    }
+
+    .titulo-servicos,
+    .titulo-parceiros {
+        width: 88%;
+    }
+
+    .titulo-servicos h2,
+    .titulo-parceiros h2 {
+        font-size: 28px;
+    }
+
+    .sobretitulo {
+        font-size: 14px;
+    }
+
+    .titulo-servicos > p {
+        font-size: 15px;
+    }
+
+    .colunas {
+        grid-template-columns: 1fr;
+        width: 88%;
+        gap: 18px;
+        margin-top: 30px;
+    }
+
+    .card {
+        padding: 24px;
+    }
+
+    .card h3 {
+        font-size: 21px;
+    }
+
+    .card p {
+        font-size: 16px;
+    }
+
+    /* HISTÓRIA */
+
+    .historia {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        width: 88%;
+        padding: 55px 0;
+    }
+
+    .historia-texto h2 {
+        font-size: 34px;
+    }
+
+    .historia-texto p {
+        font-size: 15px;
+    }
+
+    .historia-imagens img {
+        width: 100%;
+        max-width: 450px;
+    }
+
+    /* DIRETORIA */
+
+    .grupo-equipe {
+        width: 88%;
+        padding: 55px 0;
+    }
+
+    .grupo-equipe h2 {
+        font-size: 30px;
+    }
+
+    .pessoas {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .pessoa img {
+        height: 320px;
+    }
+
+    .pessoa h3 {
+        font-size: 18px;
+    }
+
+    /* PARCEIROS */
+
+    .secao-parceiros {
+        padding: 40px 0 55px;
+    }
+
+    .parceiros-container {
+        margin-top: 30px;
+    }
+
+    .grupo-parceiros {
+        gap: 35px;
+        padding-right: 35px;
+    }
+
+    .grupo-parceiros img {
+        height: 48px;
+        max-width: 125px;
+    }
+
+    /* MAPA */
+
+    .mapa {
+        flex-direction: column;
+        gap: 35px;
+        width: 88%;
+        padding: 50px 0;
+    }
+
+    .esquerda h2 {
+        font-size: 32px;
+    }
+
+    .esquerda > p {
+        font-size: 17px;
+    }
+
+    .indicadores {
+        gap: 35px;
+    }
+
+    .indicadores strong {
+        font-size: 32px;
+    }
+
+    .direita {
+        width: 100%;
+    }
+
+    /* RODAPÉ */
+
+    .rodape {
+        padding: 30px 15px;
+    }
+
+}
+
+/* ==============================
+   ACESSIBILIDADE
+============================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
